@@ -1,0 +1,10 @@
+{
+  "id": "physicsbot",
+  "name": "PhysicsBot",
+  "description": "AI-powered physics helper — solve problems, explain concepts, and get step-by-step solutions.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
